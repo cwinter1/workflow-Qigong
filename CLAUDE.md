@@ -196,3 +196,21 @@ Session lifecycle (`startSession`, `pickDay`, `startTimer`, `updateTimerDisplay`
 - Don't add UI text without both languages (`t(he, en)`), and don't drop the `nameEn` field — English search terms surface real tutorials far better than Hebrew ones
 - Don't port over Garmin/measurements/photo-journal features unless specifically asked — they don't map onto a breathwork practice
 - Don't add a rotating pool of "ancient Chinese proverbs" or invented historical color. Discussed and explicitly declined (2026-07-06): a lot of what circulates online attributed to Confucius/Laozi is fabricated or mistranslated, and a large AI-generated "wisdom" pool risks presenting invented quotes as authentic. If cultural/historical depth is wanted later, keep it narrow and verifiable — e.g. one factual paragraph on Baduanjin's actual history (roughly Song Dynasty origin, the Yue Fei attribution being legend rather than confirmed fact) on the Program screen, or a couple of properly sourced classical lines — not a large invented pool.
+
+---
+
+## Usage status (2026-12-05)
+
+Chris was not using this app: a 20-minute session was too large a daily ask. The daily push-ups,
+squats, planks and lunges routine was replaced by a grease-the-groove push-up habit that lives in the
+"Water and Protein Day" Claude artifact (many small sub-maximal sets anchored to water and protein
+taps), not in this repo or in `cwinter1/workout`. Full reasoning, data shapes and the rule for adding
+the next exercise: `cwinter1/water-and-protein`, `docs/gtg-pushups.md`.
+
+What this means here:
+- **No code change.** The app is unchanged and still works. Qigong is now an optional link in the
+  artifact's Push-ups card, not a counted daily item.
+- **Do not assume daily use** when adding features or copy (streak language, "3 mornings a week"
+  framing). Keep any change small; a smaller entry point (one movement, a few minutes) would fit
+  the new direction better than anything that lengthens the session.
+- Same-origin storage rule still holds: keep the `qf.*` prefix.
